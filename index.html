@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/utility.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <title>GEET</title>
+</head>
+
+<body>
+    <!-- -----------------------left header--------------------- -->
+    <div class="container flex bg-black roboto">
+        <div class="left ">
+            <div class="home bg-grey rounded ">
+                <i id = "cum" class="fa-solid fa-xmark"></i>
+                <div class="logo">
+                    
+                    <img class="invert" src="img/logo.svg" alt="logo">
+                </div>
+                <ul>
+                    <li><img class="invert" src="img/home.svg" alt="home"> Home</li>
+                    <li><img class="invert" src="img/search.svg" alt="search">Search</li>
+                </ul>
+            </div>
+            <!-- -----------------library section---------------------------- -->
+            <div class=" library bg-grey rounded  ">
+
+                <div class="heading ">
+
+                    <h2>
+                        <i class="fa-solid fa-list-check"></i>
+                        Your Library
+                    </h2>
+                </div>
+                <div class="song-list">
+                    <ul>
+                        <li>
+                            <i class="fa-solid fa-music"></i>
+                            <div class="info">
+                                <div>Song Name</div>
+                                <div>Song Artist</div>
+
+                            </div>
+                            <div class="playNow">
+                                <span>playnow</span>
+                                <p> <i class="fa-solid fa-play"></i></p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+                <div class="footer">
+
+                    <a href="https://www.spotify.com/in-en/legal/">Legal</a>
+                    <a href="https://www.spotify.com/in-en/safetyandprivacy/">Safety & Privacy Center</a>
+                    <a href="https://www.spotify.com/in-en/legal/privacy-policy/">Privacy Policy</a>
+                    <a href="https://www.spotify.com/in-en/legal/cookies-policy/">Cookies</a>
+                    <a href="https://www.spotify.com/in-en/legal/privacy-policy/#s3">About Ads</a>
+                    <a href="https://www.spotify.com/in-en/accessibility/">Accessibility</a>
+
+
+                </div>
+            </div>
+
+        </div>
+        <!-- -------------------rightside----------------- -->
+        <div class="right border bg-grey rounded ">
+            <div class="header">
+                
+                <div class="nav">
+                    <div class="hamburgerCon">
+                        <i id ="hamburger" class="fa-solid fa-bars "></i>
+                        <i class="fa-solid fa-angle-left"></i>
+                        <i class="fa-solid fa-angle-right"></i>
+                    </div>
+                    
+                    
+                </div>
+                <div class="buttons">
+                    <button class="signbtn">Signup</button>
+                    <button class="logbtn">Login</button>
+
+                </div>
+            </div>
+            <!-- --------------spotifyplaylist-------------------- -->
+            <div class="spotify-playlist">
+                <h1>Spotify Playlist</h1>
+
+                <!-- First Playlist -->
+                <div class="cart-container">
+                </div>
+                    
+                    
+                    
+
+<!-- -------------------------------------playbar----------------------- -->
+                    
+                    <div class="playbar">
+                        <div class="abovebar">
+                            <div class="songinfo">Song Name - Artist</div>
+                            <div class="songbutton">
+                                <i id="previous" class="fa-solid fa-backward-step"></i>
+                                <i id="play" class="fa-solid fa-play"></i>
+                                <i id="next" class="fa-solid fa-forward-step"></i>
+                            </div>  
+                            <div class="volumebutton"> 
+                            <div class="songtime"></div>
+                            
+                       
+                        <div class="volume">
+                            <i class="fa-solid fa-volume-high"></i>
+                            <div class="range">
+                                <input id = "volume-slider" type="range" name = "volume" id ="">
+                            </div>
+                        </div>
+                    </div>
+                        <div class="seekbar">
+                            <div class="circle"></div>
+                        </div>
+                    </div>
+                    
+
+                    </div>
+                </div>
+            </div>
+            <script src="js/script.js"></script>
+</body>
+
+</html>

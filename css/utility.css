@@ -1,0 +1,61 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+*{
+    font-family: "Roboto", sans-serif;
+}
+
+.flex{
+    display: flex;
+}
+.justify-center{
+    justify-content: center;
+}
+.item-center{
+    align-items: center;}
+    
+.bg-black{
+    background:black;
+    color: white;
+}
+.invert{
+    filter: invert(1);
+}
+.bg-grey{
+    background-color:#121212;
+}
+.rounded{
+    border-radius: 7px;
+}
+.margin{
+    margin: 10px;
+}
+.p-1{
+    padding: 14px;
+}
+
+.nav{
+    color: white;
+}
+/* Scrollbar styling for WebKit browsers (Chrome, Edge, Safari) */
+::-webkit-scrollbar {
+    width: 10px; /* Scrollbar width */
+}
+
+::-webkit-scrollbar-track {
+    background: #111; /* Track background (dark gray/black) */
+}
+
+::-webkit-scrollbar-thumb {
+    background: #444; /* Scroll thumb (medium gray) */
+    border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #666; /* Lighter gray on hover */
+}
+
+/* Firefox Scrollbar (for dark theme) */
+* {
+    scrollbar-width: thin; /* thin | auto */
+    scrollbar-color: #444 #111; /* thumb color | track color */
+}

@@ -1,0 +1,292 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {}
+
+
+.left {
+    width: 30vw;
+    padding: 10px;
+}
+
+.right {
+    width: 70vw;
+    margin-top: 10px;
+    border-left: 2px solid #080707; /* thin dark-gray border */
+    border-top-left-radius: 50px;
+    position: relative; 
+    
+}
+
+.home ul li {
+    display: flex;
+    width: 20px;
+    list-style: none;
+    gap: 15px;
+    padding: 14px;
+
+}
+
+.home {
+    padding: 10px;
+}
+
+/* -----------------library------------ */
+.heading {
+    display: flex;
+    gap: 15px;
+    width: 100%;
+    padding-top: 14px;
+    font-weight: 30px;
+    margin-top: 20px;
+    align-items: center;
+    font-size: 12px;
+    margin-left: 15px;
+}
+
+.heading h2 {
+    margin: 3px
+}
+
+.library {
+    height: 80vh;
+    position: relative;
+}
+
+/* ------------- library footer--------------- */
+.footer {
+    display: flex;
+    font-size: 10px;
+    gap: 13px;
+    color: grey;
+    position: absolute;
+    bottom: 0;
+}
+
+.footer a {
+    color: grey;
+}
+
+/* ----------------spotify playlist header---------------------- */
+.header {
+    display: flex;
+    justify-content: space-between;
+    background-color: rgb(24, 23, 23);
+    padding: 0px;
+    
+
+}
+
+
+.header * {
+    padding: 10px;
+
+
+}
+
+.spotify-playlist {
+    padding: 0px;
+    padding-top: 10px;
+
+
+}
+
+.spotify-playlist h1 {
+    padding-left: 28px;
+}
+
+.cart-container {
+    margin: 30px;
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    overflow-y: auto;
+    max-height: 80vh;
+}
+
+.card {
+    background-color: #252525;
+    border-radius: 5px;
+    width: 200px;
+    padding: 10px;
+}
+
+
+
+.spotify-playlist .card {
+    width: 200px;
+    padding-top: 40px;
+    background-color: #252525;
+    border-radius: 5px;
+    margin-top: 30px;
+
+}
+
+.card>* {
+    padding-top: 1px;
+
+
+}
+
+.card img {
+    width: 100%;
+    object-fit: contain;
+}
+
+.card {
+
+    padding-left: 17px;
+    padding-right: 17px;
+}
+
+.play {
+    display: inline-grid;
+    place-items: center;
+    width: 30px;
+    /* change size here */
+    height: 30px;
+    border-radius: 40%;
+    background: #28a745;
+    /* green fill inside */
+    border: 6px solid #28a745;
+}
+
+.play .fa-play {
+    color: #000;
+    font-size: 20px;
+}
+
+.card {
+    position: relative;
+}
+
+.play {
+    position: absolute;
+    right: 18px;
+    bottom: 50px;
+    opacity: 0;
+    transition: bottom 0.4s ease, opacity 0.4s ease;
+}
+
+.card:hover .play {
+    bottom: 75px;
+    opacity: 1;
+}
+
+.signbtn {
+    background-color: rgb(37, 35, 35);
+    border: 2px solid rgb(37, 35, 35);
+    color: rgb(180, 174, 174);
+    font-weight: bold;
+    border-radius: 20px;
+    padding: 10px;
+    width: 80px;
+    cursor: pointer;
+}
+
+.logbtn {
+    background-color: white;
+    border: 2px solid rgb(37, 35, 35);
+    color: black;
+    font-weight: bold;
+    border-radius: 20px;
+    padding: 10px;
+    width: 80px;
+    cursor: pointer;
+}
+
+.signbtn:hover {
+    font-size: 0.9rem;
+}
+
+.logbtn:hover {
+    font-size: 0.9rem;
+}
+/* ---------------------playbar---------------------- */
+
+.playbar{
+    position: fixed;
+    bottom: 20px;
+    background-color: rgb(40, 39, 39);
+    width: 65%;
+    padding: 10px;
+    height: 50px;
+    
+}
+.songbutton{
+    display: flex;
+    justify-content: center;
+    
+}
+.songbutton .fa-solid{
+    margin-inline: 15px;
+    font-size:25px ; 
+    margin-bottom: 10px;
+    margin-top: 5px;
+}
+.playbar{
+    border-radius: 10px;
+
+}
+
+.song-list ul{
+    padding-left: 15px;
+    padding-right: 10px;
+    
+}
+.song-list ul li{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    cursor: pointer;
+    padding: 12px;
+    border: 1px solid white;
+    border-radius: 6px;
+    margin: 6px 0;
+    gap: 12px;
+    min-height: 60px;  
+    
+}
+.song-list .info{
+    font-size: 13px;
+    width: 344px;
+}
+.playNow {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+.song-list{
+    height: 450px;
+    overflow: auto;
+    
+}
+.seekbar{
+    height: 2px;
+    width: 98%;
+    background:  white;
+    position: absolute;
+    bottom: 10px;
+    border-radius: 10px;
+   
+}
+.circle{
+    width: 13px;
+    height: 13px;
+    border-radius: 13px;
+    background-color: white;
+    position: relative;
+    bottom: 5px;
+    margin-left: 0;
+    transition: left 0.5s;
+
+}
+.songbutton .fa-solid{
+    cursor: pointer;
+}
+
+
+
